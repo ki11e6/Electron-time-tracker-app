@@ -7,5 +7,9 @@ export default defineConfig({
   build:{
     outDir:'dist-react'
   },
-  base:'./'
+  base:'./',
+  server:{
+    port:5123,
+    strictPort:true
+  }
 })
