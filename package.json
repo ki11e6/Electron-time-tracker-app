@@ -1,8 +1,8 @@
 {
-  "name": "firstapp",
+  "name": "timetracker",
   "private": true,
   "version": "0.0.0",
-  "description": "My first Electron app with React",
+  "description": "Time tracker app build with Electron, React , Vite and Typescript",
   "license": "MIT",
   "type": "module",
   "main": "dist-electron/main.js",
