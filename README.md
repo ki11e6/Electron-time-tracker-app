@@ -73,6 +73,6 @@ export default defineConfig([
 For Linux users, you'll need to configure the Chrome sandbox permissions:
 
 ```bash
-sudo chmod 4755 node_modules/electron/dist/chrome-sandbox
 sudo chown root:root node_modules/electron/dist/chrome-sandbox
+sudo chmod 4755 node_modules/electron/dist/chrome-sandbox
 ```
